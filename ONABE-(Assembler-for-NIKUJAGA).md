@@ -7,6 +7,9 @@ NIKUJAGAのアセンブリコードを機械語に変換するアセンブラ
 シミュレータ: [simulator (mipsim)](https://github.com/cpuex2019-1/simulator)
 
 # version
+## 3.1
+* FNEGの追加
+
 ## 3.0
 * 浮動小数点レジスタに対応
 * input, output, 浮動小数点演算に対応
