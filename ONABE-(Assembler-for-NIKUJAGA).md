@@ -7,7 +7,7 @@ NIKUJAGAのアセンブリコードを機械語に変換するアセンブラ
 シミュレータ: [simulator (mipsim)](https://github.com/cpuex2019-1/simulator)
 
 # version
-## 3.1
+## 3.2
 * 忘れていたOUTFへの対応
 
 ## 3.1
